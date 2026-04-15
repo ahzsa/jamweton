@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0b1a3a, #020617);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* 🌟 BINTANG GALAXY */
+body::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: transparent;
+  background-image: 
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 2px, transparent 2px);
+  background-size: 50px 50px, 80px 80px, 120px 120px;
+  opacity: 0.2;
+  animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars {
+  from { transform: translate(0,0); }
+  to { transform: translate(-200px, -300px); }
+}
+
+/* 🌌 CARD */
+.card {
+  position: relative;
+  backdrop-filter: blur(15px);
+  background: rgba(10, 20, 60, 0.5);
+  padding: 40px 60px;
+  border-radius: 25px;
+  text-align: center;
+
+  /* ✨ SHADOW GALAXY */
+  box-shadow: 
+    0 0 40px rgba(0, 150, 255, 0.3),
+    0 0 80px rgba(0, 80, 255, 0.2),
+    0 10px 40px rgba(0,0,0,0.7);
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 
+    0 0 60px rgba(0, 200, 255, 0.5),
+    0 0 120px rgba(0, 100, 255, 0.3),
+    0 15px 50px rgba(0,0,0,0.8);
+}
+
+/* 📅 TANGGAL */
+#date {
+  font-size: 22px;
+  margin-bottom: 10px;
+  opacity: 0.8;
+
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* ⏰ JAM */
+#time {
+  font-size: 70px;
+  margin: 10px 0;
+  font-weight: bold;
+
+  /* 🌟 GLOW BIRU */
+  color: #7dd3fc;
+  text-shadow: 
+    0 0 10px #38bdf8,
+    0 0 20px #0ea5e9,
+    0 0 40px #0284c7;
+}
+
+/* 🌙 WETON */
+#weton {
+  font-size: 26px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  color: #020617;
+  background: linear-gradient(135deg, #7dd3fc, #c084fc);
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 12px;
+
+  box-shadow: 
+    0 0 20px rgba(125, 211, 252, 0.6),
+    0 5px 20px rgba(0,0,0,0.5);
+
+  text-shadow: 1px 1px 3px rgba(255,255,255,0.5);
+}
